@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+instance/*.sqlite
+instance/uploads/*
+!instance/uploads/evidence_readme.txt
+.pytest_cache/
